@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Find My Phone"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Set a secret keyword, then text it to this phone to get its location back, or add RING / RING STOP to make it play a loud sound."
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/editKeyword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g. Xk9-locate-47q"
+        android:inputType="textVisiblePassword"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSaveKeyword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save keyword"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnGrantPermissions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Grant SMS &amp; location permissions"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnBatteryOptimization"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Disable battery optimization for this app"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnNotificationSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Fix notification permission (needed for RING)"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/textPermissionStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="14sp"
+        android:lineSpacingExtra="4dp" />
+
+</LinearLayout>
